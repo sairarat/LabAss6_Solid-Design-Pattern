@@ -1,0 +1,1 @@
+# LabAss6_Solid-Design-Pattern
